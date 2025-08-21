@@ -1,0 +1,8 @@
+{
+  "name": "appwrite-google-auth",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "appwrite": "^18.2.0"
+  }
+}
